@@ -704,13 +704,3 @@ footer a {
         max-width: 286px;
     }
 }
-
-@font-face {
-    font-family: 'gilroy-bold';
-    src: url('../fonts/gilroy-bold.ttf') format('truetype');
-}
-
-@font-face {
-    font-family: 'gilroy-regular';
-    src: url('../fonts/gilroy-regular.ttf') format('truetype');
-}
