@@ -54,9 +54,11 @@ const movies = {
       люди Росса попадают в самое пекло. Отныне им придётся выживать: сплотиться и достигнуть цели, либо отчаяться и погибнуть. И всё же эти храбрые, поистине невозмутимые ребята готовы 
       реализовать даже не реализуемое. Но не всё так просто, как кажется на первый взгляд...
     `,
+    footage1: "../images/image26.jpg",
+    footage2: "../images/image27.jpg",
+    footage3: "../images/image28.jpg",
     trailer: "https://www.youtube.com/embed/r6EdjercEoI?si=TceBOeziNICFyrDp"
   },
-
 
   2: {
     image: "../images/image7.jpg",
@@ -276,6 +278,9 @@ if (movie) {
   document.getElementById("movie-tagline").textContent = movie.tagline;
   document.getElementById("movie-description").textContent = movie.description;
   document.getElementById("movie-trailer").src = movie.trailer;
+  document.getElementById("movie-footage1").src = movie.footage1;
+  document.getElementById("movie-footage2").src = movie.footage2;
+  document.getElementById("movie-footage3").src = movie.footage3;
 } else {
   document.getElementById("movie").innerHTML = "<h1>Фильм не найден</h1>";
 }

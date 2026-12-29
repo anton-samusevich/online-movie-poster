@@ -203,6 +203,25 @@ header a:hover {
   gap: 20px;
 }
 
+.footage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.movie-footage {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+#movie-footage1, #movie-footage2, #movie-footage3 {
+  border: 2px solid rgb(62, 61, 61);
+  border-radius: 5%;
+  width: 420px;
+  height: auto;
+}
+
 .trailer {
   display: flex;
   flex-direction: column;
