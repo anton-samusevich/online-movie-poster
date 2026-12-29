@@ -39,9 +39,52 @@
       </div>
     </header>
     <div class="body">
-      <div class="cards-container" id="cards">
-        <div class="card">
-          <img src="../images/image6.jpg" alt="Movie 1">
+      <div class="movie-container" id="movie">
+        <div class="movie-poster">
+          <img id="movie-image" src="" alt="">
+          <div class="movie-info">
+            <h1 id="movie-title"></h1>
+            <div class="movie-details">
+              <div class="movie-label">
+                <p class="label">Жанр: </p>
+                <p id="movie-genre"></p>
+              </div>
+              <div class="movie-label">
+                <p class="label">Год: </p>
+                <p id="movie-year"></p>
+              </div>
+              <div class="movie-label">
+                <p class="label">Страна: </p>
+                <p id="movie-country"></p>
+              </div>
+              <div class="movie-label">
+                <p class="label">Режиссер: </p>
+                <p id="movie-director"></p>
+              </div>
+              <div class="movie-text">
+                <p class="label">Актеры: </p>
+                <p id="movie-cast"></p>
+              </div>
+              <div class="movie-label">
+                <p class="label">Продолжительность: </p>
+                <p id="movie-duration"></p>
+              </div>
+              <div class="movie-label">
+                <p class="label">Слоган: </p>
+                <p id="movie-tagline"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="description">
+          <h2>Описание</h2>
+          <p id="movie-description"></p>
+        </div>
+        <div class="trailer">
+          <h2>Трейлер</h2>
+          <iframe id="movie-trailer" src="" title="Трейлер фильма" referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+          </iframe>
         </div>
       </div>
       <footer>

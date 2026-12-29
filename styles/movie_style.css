@@ -123,152 +123,98 @@ header a:hover {
   color: gray;
 }
 
-.slider-container {
-  position: relative;
-  max-width: 1000px;
-  margin: 0 auto;
-  overflow: hidden;
-}
-
-.slider {
+.movie-container {
   display: flex;
-  transition: transform 0.5s ease-in-out;
-  align-items: center;
-  padding-top: 80px;
-}
-
-.slide {
-  flex: 0 0 100%;
-  box-sizing: border-box;
-  display: flex;
-  justify-content: center;
-}
-
-.slide img {
-  width: 85%;
-  height: auto;
-  display: block;
-  border-radius: 12%;
-  border: 2px solid rgb(62, 61, 61);
-  margin: 0 auto;
-}
-
-.prev,
-.next {
-  position: absolute;
-  top: 45%;
-  font-size: 36px;
-  cursor: pointer;
-  transition: transform 0.3s ease-in-out;
-  color: white;
-  transform: translateY(-50%);
-}
-
-.light-mode .prev {
-  color: black;
-}
-
-.light-mode .next {
-  color: black;
-}
-
-.prev {
-  left: 10px;
-}
-
-.next {
-  right: 10px;
-}
-
-.prev:hover,
-.next:hover {
-  color: gray;
-}
-
-.prev:active,
-.next:active {
-  transform: translateY(-50%) scale(0.8);
-  transform-origin: center;
-}
-
-.slider-dots {
-  display: flex;
-  justify-content: center;
-  margin: 20px 0 80px 0;
-}
-
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: gray;
-  margin: 0 5px;
-  cursor: pointer;
-}
-
-.active-dot {
-  background-color: white;
-}
-
-.light-mode .active-dot {
-  background-color: black;
-}
-
-.cards-container {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0px, 1fr));
-  justify-items: center;
-  row-gap: 80px;
+  flex-direction: column;
   padding: 80px 0;
-  border-top: 1px solid gray;
+  gap: 80px;
 }
 
-.card {
-  position: relative;
-  flex: 0 0 25%;
-  box-sizing: border-box;
-  border: 2px solid rgb(62, 61, 61);
-  border-radius: 5%;
-  overflow: hidden;
-  height: 508px;
-  min-width: 356px;
-  max-width: 356px;
-}
-
-.card img {
+.movie-poster {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+}
+
+.movie-label {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+.movie-text {
   display: block;
+}
+
+.movie-text .label,
+#movie-cast {
+  display: inline;
   margin: 0;
 }
 
-.card .overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.7);
-  opacity: 0;
-  transition: opacity 0.3s ease;
+.label {
+  color: rgb(130, 128, 128);
+  font-weight: 700;
+}
+
+.movie-poster img {
+  flex: 0 0 356px;
+  width: 356px;
+  height: 508px;
+  object-fit: cover;
+  display: block;
+  border: 2px solid rgb(62, 61, 61);
+  border-radius: 5%;
+  box-sizing: border-box;
+}
+
+.movie-info {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: white;
-  text-align: center;
+  gap: 30px;
+}
+
+.movie-poster h1 {
+  margin: 0;
+}
+
+#movie h1, h2 {
   font-family: 'gilroy-bold', sans-serif;
+  margin: 0;
 }
 
-.card:hover .overlay {
-  opacity: 1;
+#movie p {
+  font-family: 'gilroy-regular', sans-serif;
+  margin: 0;
+  line-height: 1.5;
 }
 
-.card .overlay h3,
-.card .overlay p {
-  margin: 5px;
-  font-size: 24px;
+.movie-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.trailer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+#movie-trailer {
+  border: 2px solid rgb(62, 61, 61);
+  border-radius: 5%;
+  width: 720px;
+  height: 405px;
 }
 
 footer {

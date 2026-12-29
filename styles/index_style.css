@@ -233,6 +233,7 @@ header a:hover {
   height: 508px;
   min-width: 356px;
   max-width: 356px;
+  cursor: pointer;
 }
 
 .card img {
