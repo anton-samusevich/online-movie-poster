@@ -180,7 +180,8 @@ header a:hover {
   margin: 0;
 }
 
-#movie h1, h2 {
+#movie h1,
+h2 {
   font-family: 'gilroy-bold', sans-serif;
   margin: 0;
 }
@@ -209,17 +210,62 @@ header a:hover {
   gap: 20px;
 }
 
-.movie-footage {
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-}
-
-#movie-footage1, #movie-footage2, #movie-footage3 {
+.slider-container {
+  width: 720px;
+  height: 460px;
+  overflow: hidden;
+  position: relative;
   border: 2px solid rgb(62, 61, 61);
   border-radius: 5%;
-  width: 420px;
-  height: auto;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slider img {
+  width: 720px;
+  height: 460px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 43%;
+  font-size: 36px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+  color: white;
+}
+
+.light-mode .prev {
+  color: black;
+}
+
+.light-mode .next {
+  color: black;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.prev:hover,
+.next:hover {
+  color: gray;
+}
+
+.prev:active,
+.next:active {
+  transform: translateY(-50%) scale(0.8);
+  transform-origin: center;
 }
 
 .trailer {

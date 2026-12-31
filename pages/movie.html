@@ -82,10 +82,14 @@
         </div>
         <div class="footage">
           <h2>Фото</h2>
-          <div class="movie-footage">
-            <img id="movie-footage1" src="" alt="">
-            <img id="movie-footage2" src="" alt="">
-            <img id="movie-footage3" src="" alt="">
+          <div class="slider-container">
+            <div class="slider" id="slider">
+              <img id="movie-slide1" src="photo1.jpg" alt="">
+              <img id="movie-slide2" src="photo2.jpg" alt="">
+              <img id="movie-slide3" src="photo3.jpg" alt="">
+            </div>
+            <div class="prev" onclick="changeSlide(-1)">&#10094;</div>
+            <div class="next" onclick="changeSlide(1)">&#10095;</div>
           </div>
         </div>
         <div class="trailer">

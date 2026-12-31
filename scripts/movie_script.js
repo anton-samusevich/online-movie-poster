@@ -1,5 +1,4 @@
 let currentSlide = 1; //переменная для хранения текущего слайда
-let autoSlideInterval; //переменная для хранения интервала переключения
 
 //функция для переключения темы 
 function toggleTheme() {
@@ -37,6 +36,29 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
+//функция для отображения конкретного слайда
+function showSlide(index) {
+  const slides = document.querySelector('.slider');
+  const totalSlides = slides.children.length;
+
+  //обновление текущего индекса слайда
+  currentSlide += index;
+
+  if (currentSlide > totalSlides) {
+    currentSlide = 1;
+  } else if (currentSlide < 1) {
+    currentSlide = totalSlides;
+  }
+
+  const transformValue = -100 * (currentSlide - 1) + '%';
+  slides.style.transform = 'translateX(' + transformValue + ')';
+}
+
+//функция для смены слайда и сброса интервала
+function changeSlide(index) {
+  showSlide(index);
+}
+
 const movies = {
   1: {
     image: "../images/image6.jpg",
@@ -54,9 +76,9 @@ const movies = {
       люди Росса попадают в самое пекло. Отныне им придётся выживать: сплотиться и достигнуть цели, либо отчаяться и погибнуть. И всё же эти храбрые, поистине невозмутимые ребята готовы 
       реализовать даже не реализуемое. Но не всё так просто, как кажется на первый взгляд...
     `,
-    footage1: "../images/image26.jpg",
-    footage2: "../images/image27.jpg",
-    footage3: "../images/image28.jpg",
+    slide1: "../images/image26.jpg",
+    slide2: "../images/image27.jpg",
+    slide3: "../images/image28.jpg",
     trailer: "https://www.youtube.com/embed/r6EdjercEoI?si=TceBOeziNICFyrDp"
   },
 
@@ -278,9 +300,9 @@ if (movie) {
   document.getElementById("movie-tagline").textContent = movie.tagline;
   document.getElementById("movie-description").textContent = movie.description;
   document.getElementById("movie-trailer").src = movie.trailer;
-  document.getElementById("movie-footage1").src = movie.footage1;
-  document.getElementById("movie-footage2").src = movie.footage2;
-  document.getElementById("movie-footage3").src = movie.footage3;
+  document.getElementById("movie-slide1").src = movie.slide1;
+  document.getElementById("movie-slide2").src = movie.slide2;
+  document.getElementById("movie-slide3").src = movie.slide3;
 } else {
   document.getElementById("movie").innerHTML = "<h1>Фильм не найден</h1>";
 }
