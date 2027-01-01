@@ -139,17 +139,17 @@ header a:hover {
 }
 
 .movie-label {
-  display: flex;
-  flex-direction: row;
-  gap: 5px;
-}
-
-.movie-text {
   display: block;
 }
 
-.movie-text .label,
-#movie-cast {
+.movie-label .label,
+#movie-genre,
+#movie-year,
+#movie-country,
+#movie-director,
+#movie-cast,
+#movie-duration,
+#movie-tagline {
   display: inline;
   margin: 0;
 }
@@ -211,8 +211,8 @@ h2 {
 }
 
 .slider-container {
-  width: 720px;
-  height: 460px;
+  width: 700px;
+  height: 394px;
   overflow: hidden;
   position: relative;
   border: 2px solid rgb(62, 61, 61);
@@ -225,8 +225,8 @@ h2 {
 }
 
 .slider img {
-  width: 720px;
-  height: 460px;
+  width: 700px;
+  height: 394px;
   flex-shrink: 0;
   object-fit: cover;
 }
@@ -264,7 +264,7 @@ h2 {
 
 .prev:active,
 .next:active {
-  transform: translateY(-50%) scale(0.8);
+  transform: scale(0.8);
   transform-origin: center;
 }
 
@@ -278,8 +278,8 @@ h2 {
 #movie-trailer {
   border: 2px solid rgb(62, 61, 61);
   border-radius: 5%;
-  width: 720px;
-  height: 405px;
+  width: 700px;
+  height: 394px;
 }
 
 footer {
@@ -491,26 +491,71 @@ footer a {
 }
 
 @media (max-width: 1200px) {
-  .card {
+  .movie-poster img {
     height: 458px;
     min-width: 306px;
     max-width: 306px;
   }
+
+  .slider-container {
+    width: 650px;
+    height: 366px;
+  }
+
+  .slider img {
+    width: 650px;
+    height: 366px;
+  }
+
+  #movie-trailer {
+    width: 650px;
+    height: 366px;
+  }
 }
 
 @media (max-width: 1000px) {
-  .card {
+  .movie-poster img {
     height: 408px;
     min-width: 256px;
     max-width: 256px;
   }
+
+  .slider-container {
+    width: 600px;
+    height: 338px;
+  }
+
+  .slider img {
+    width: 600px;
+    height: 338px;
+  }
+
+  #movie-trailer {
+    width: 600px;
+    height: 338px;
+  }
 }
 
 @media (max-width: 850px) {
-  .card {
+  .movie-poster img {
     height: 383px;
     min-width: 231px;
     max-width: 231px;
+  }
+
+  .slider-container {
+    width: 550px;
+    height: 309px;
+  }
+
+  .slider img {
+    width: 550px;
+    height: 309px;
+  }
+
+  #movie-trailer {
+    width: 550px;
+    height: 309px;
   }
 }
 
@@ -535,10 +580,6 @@ footer a {
     display: block;
   }
 
-  .slider {
-    padding-top: 70px;
-  }
-
   .sections {
     display: flex;
     flex-direction: row;
@@ -552,7 +593,7 @@ footer a {
     margin: 0;
   }
 
-  .card {
+  .movie-poster img {
     height: 408px;
     min-width: 256px;
     max-width: 256px;
@@ -564,6 +605,21 @@ footer a {
     justify-items: center;
     padding: 60px 0;
     row-gap: 60px;
+  }
+
+  .slider-container {
+    width: 520px;
+    height: 293px;
+  }
+
+  .slider img {
+    width: 520px;
+    height: 293px;
+  }
+
+  #movie-trailer {
+    width: 520px;
+    height: 293px;
   }
 
   footer h3 {
@@ -598,10 +654,25 @@ footer a {
 }
 
 @media (max-width: 600px) {
-  .card {
+  .movie-poster img {
     height: 358px;
     min-width: 206px;
     max-width: 206px;
+  }
+
+  .slider-container {
+    width: 480px;
+    height: 270px;
+  }
+
+  .slider img {
+    width: 480px;
+    height: 270px;
+  }
+
+  #movie-trailer {
+    width: 480px;
+    height: 270px;
   }
 }
 
@@ -615,10 +686,6 @@ footer a {
   }
 
   .theme-toggle {
-    display: none;
-  }
-
-  .slider-container {
     display: none;
   }
 
@@ -639,12 +706,6 @@ footer a {
     font-size: 26px;
   }
 
-  .card {
-    height: 508px;
-    min-width: 356px;
-    max-width: 356px;
-  }
-
   .cards-container {
     display: flex;
     flex-direction: column;
@@ -652,6 +713,30 @@ footer a {
     align-items: center;
     padding: 40px 0;
     row-gap: 40px;
+  }
+
+  .slider-container {
+    width: 340px;
+    height: 191px;
+  }
+
+  .slider img {
+    width: 340px;
+    height: 191px;
+  }
+
+  #movie-trailer {
+    width: 340px;
+    height: 191px;
+  }
+
+  #movie h1 {
+    font-size: 24px;
+  }
+
+  .movie-poster {
+    display: flex;
+    flex-direction: column;
   }
 
   footer h3 {
@@ -693,9 +778,24 @@ footer a {
 }
 
 @media (max-width: 380px) {
-  .card {
+  .movie-poster img {
     height: 438px;
     min-width: 286px;
     max-width: 286px;
+  }
+
+  .slider-container {
+    width: 340px;
+    height: 191px;
+  }
+
+  .slider img {
+    width: 340px;
+    height: 191px;
+  }
+
+  #movie-trailer {
+    width: 340px;
+    height: 191px;
   }
 }
